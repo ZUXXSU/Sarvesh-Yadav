@@ -12,7 +12,7 @@ const iconComponents: { [key: string]: React.ReactNode } = {
 export function About() {
   const { about } = data;
 
-  if (!about || ((!about.description || about.description.trim() === '') && (!about.highlights || about.highlights.length === 0))) {
+  if (!about || (!about.highlights || about.highlights.length === 0)) {
     return null; // Don't render if no data
   }
 
@@ -44,31 +44,7 @@ export function About() {
 
           
 
-          <motion.div 
-
-            className="mb-12 text-center max-w-3xl mx-auto"
-
-            initial={{ opacity: 0 }}
-
-            whileInView={{ opacity: 1 }}
-
-            viewport={{ once: true }}
-
-            transition={{ duration: 0.6, delay: 0.2 }}
-
-          >
-
-            {about.description && about.description.trim() !== '' && (
-
-              <p className="text-muted-foreground text-lg mb-6">
-
-                {about.description}
-
-              </p>
-
-            )}
-
-          </motion.div>
+          
 
           
 

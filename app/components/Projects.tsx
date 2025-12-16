@@ -62,7 +62,7 @@ export function Projects() {
                   </div>
                 )}
                 
-                {(project.link || project.github) && (
+                {project.link && (
                   <div className="flex gap-4">
                     {project.link && (
                       <a href={project.link} className="text-white bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 flex items-center gap-2 rounded-md px-3 py-1">
@@ -70,12 +70,7 @@ export function Projects() {
                         View Project
                       </a>
                     )}
-                    {project.github && (
-                      <a href={project.github} className="text-muted-foreground hover:text-foreground flex items-center gap-2">
-                        <Github className="w-4 h-4" />
-                        Code
-                      </a>
-                    )}
+
                   </div>
                 )}
               </div>
