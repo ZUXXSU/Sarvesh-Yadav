@@ -1,0 +1,188 @@
+{
+  "hero": {
+    "name": "Sarvesh Yadav",
+    "title": "Data Analyst",
+    "description": "Transforming complex data into actionable insights. Specialized in statistical analysis, data visualization, and business intelligence to drive data-driven decision making.",
+    "experience": {
+      "value": "1",
+      "unit": "Year Experience"
+    },
+    "social": {
+      "linkedin": "https://www.linkedin.com/in/sarvesh-yadav-6ab561208/",
+      "github": "https://github.com/ZUXXSU",
+      "instagram": "https://www.instagram.com/sarveshhh__03/",
+      "email": "ysarvesh34@gmail.com"
+    }
+  },
+  "about": {
+    "highlights": [
+      {
+        "icon": "Database",
+        "title": "Data Management",
+        "description": "Proficient in SQL for data extraction, transformation, and loading (ETL)."
+      },
+      {
+        "icon": "BarChart3",
+        "title": "Visualization",
+        "description": "Skilled in creating insightful dashboards with tools like Tableau and Power BI."
+      },
+      {
+        "icon": "Brain",
+        "title": "Statistical Analysis",
+        "description": "Experienced in using Python (Pandas, NumPy) for statistical modeling."
+      },
+      {
+        "icon": "TrendingUp",
+        "title": "Business Intelligence",
+        "description": "Adept at translating data into actionable business strategies and KPIs."
+      }
+    ]
+  },
+  "skills": {
+    "technical": [
+      { "name": "SQL", "level": 95 },
+      { "name": "Python (Pandas, NumPy, Scikit-learn)", "level": 90 },
+      { "name": "Tableau & Power BI", "level": 88 },
+      { "name": "Microsoft Excel", "level": 85 },
+      { "name": "R", "level": 80 },
+      { "name": "Statistical Analysis", "level": 92 }
+    ],
+    "soft": [
+      { "name": "Problem Solving", "level": 95 },
+      { "name": "Communication & Storytelling", "level": 90 },
+      { "name": "Critical Thinking", "level": 88 },
+      { "name": "Business Acumen", "level": 85 }
+    ],
+    "tools": [
+      "Python", "SQL", "Tableau", "Power BI", "R", "Excel", "Git", "Jupyter", "AWS", "Azure", "MongoDB", "PostgreSQL", "BigQuery", "Snowflake", "Databricks"
+    ]
+  },
+  "projects": [
+    {
+      "title": "Sales Performance Dashboard",
+      "description": "Developed an interactive dashboard analyzing sales trends across multiple regions, resulting in a 15% increase in revenue through data-driven insights.",
+      "image": "https://images.unsplash.com/photo-1759661966728-4a02e3c6ed91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhJTIwdmlzdWFsaXphdGlvbiUyMGRhc2hib2FyZHxlbnwxfHx8fDE3NjU1MjE3ODR8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "tags": ["Python", "Tableau", "SQL"],
+      "link": "#"
+    },
+    {
+      "title": "Customer Churn Prediction",
+      "description": "Built a machine learning model to predict customer churn with 89% accuracy, enabling proactive retention strategies and saving $2M annually.",
+      "image": "https://images.unsplash.com/photo-1723987251277-18fc0a1effd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGFuYWx5dGljcyUyMGNoYXJ0fGVufDF8fHx8MTc2NTUwODY3Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "tags": ["Python", "Scikit-learn", "pandas"],
+      "link": "#"
+    },
+    {
+      "title": "Market Segmentation Analysis",
+      "description": "Conducted comprehensive market segmentation using clustering algorithms, identifying 5 key customer segments for targeted marketing campaigns.",
+      "image": "https://images.unsplash.com/photo-1740908900846-4bbd4f22c975?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhJTIwc2NpZW5jZSUyMHByb2plY3R8ZW58MXx8fHwxNzY1NjIyNjk2fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "tags": ["R", "K-means", "Power BI"],
+      "link": "#"
+    },
+    {
+      "title": "Financial Forecasting Model",
+      "description": "Created time-series forecasting models for financial planning, improving budget accuracy by 25% and supporting strategic decision-making.",
+      "image": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmaW5hbmNpYWwlMjBhbmFseXNpc3xlbnwxfHx8fDE3NjU2MDYxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+      "tags": ["Python", "ARIMA", "SQL"],
+      "link": "#"
+    }
+  ],
+  "achievements": {
+    "stats": [
+      {
+        "icon": "TrendingUp",
+        "value": "$5M+",
+        "label": "Revenue Impact",
+        "description": "Generated through data-driven insights"
+      },
+      {
+        "icon": "Users",
+        "value": "50+",
+        "label": "Projects Completed",
+        "description": "Across various industries"
+      },
+      {
+        "icon": "Zap",
+        "value": "35%",
+        "label": "Efficiency Gain",
+        "description": "Average process improvement"
+      },
+      {
+        "icon": "Award",
+        "value": "15+",
+        "label": "Certifications",
+        "description": "In data analytics & BI"
+      }
+    ],
+    "awards": [
+      {
+        "year": "2024",
+        "title": "Data Analyst of the Year",
+        "organization": "Tech Analytics Association",
+        "description": "Recognized for outstanding contributions to business intelligence"
+      },
+      {
+        "year": "2023",
+        "title": "Innovation Award",
+        "organization": "DataCon Summit",
+        "description": "For developing breakthrough predictive analytics solution"
+      },
+      {
+        "year": "2022",
+        "title": "Excellence in Analytics",
+        "organization": "Industry Analytics Forum",
+        "description": "Awarded for exceptional work in customer behavior analysis"
+      }
+    ],
+    "certifications": [
+      "Google Data Analytics Professional Certificate",
+      "Microsoft Certified: Data Analyst Associate",
+      "Tableau Desktop Specialist",
+      "AWS Certified Data Analytics",
+      "Python for Data Science (IBM)"
+    ]
+  },
+  "experience": [
+    {
+      "period": "2022 - Present",
+      "role": "Senior Data Analyst",
+      "company": "TechCorp Solutions",
+      "location": "San Francisco, CA",
+      "description": "Leading data analytics initiatives for enterprise clients, managing a team of 4 analysts, and delivering insights that drive strategic business decisions.",
+      "achievements": [
+        "Implemented automated reporting system reducing manual work by 60%",
+        "Developed predictive models improving forecast accuracy by 32%",
+        "Led migration of analytics infrastructure to cloud, reducing costs by $150K annually"
+      ]
+    },
+    {
+      "period": "2020 - 2022",
+      "role": "Data Analyst",
+      "company": "DataInsights Inc",
+      "location": "New York, NY",
+      "description": "Specialized in customer analytics and market research, creating dashboards and reports for C-level executives.",
+      "achievements": [
+        "Built comprehensive customer segmentation model used across organization",
+        "Increased dashboard adoption rate from 40% to 85% through improved UX",
+        "Collaborated with product team to launch data-driven feature recommendations"
+      ]
+    },
+    {
+      "period": "2019 - 2020",
+      "role": "Junior Data Analyst",
+      "company": "Analytics First",
+      "location": "Boston, MA",
+      "description": "Performed data cleaning, analysis, and visualization for various business units.",
+      "achievements": [
+        "Created 20+ automated reports saving 15 hours per week",
+        "Conducted A/B testing analysis for marketing campaigns",
+        "Received 'Rising Star' award for exceptional analytical work"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "ysarvesh34@gmail.com",
+    "phone": "+91 7506348421",
+    "location": "Mumbai, India"
+  }
+}
